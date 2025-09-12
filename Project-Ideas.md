@@ -10,8 +10,8 @@ What the website is going to do:
 List of things we need to do:
 	Import files we want to start with into the Github.
 	Figure out how/if you can import databases into Github.
-	Website design layout
-	Assign roles
+	Website design layout,
+	Assign roles,
 	Decide Team Name/Logo/meetings
 
 
